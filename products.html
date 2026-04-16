@@ -1,0 +1,144 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - SG Leather Shop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="images/comp/logo.jpg" alt="SG Leather Shop"></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="products-header">
+        <div class="container">
+            <h1>Our Leather Collection</h1>
+            <p>Premium handcrafted leather goods for every occasion</p>
+        </div>
+    </section>
+
+  <section class="product-categories">
+    <div class="container">
+        <ul class="category-tabs">
+            <li><a href="#all" class="active">All Products</a></li>
+            <li><a href="#shoes">Shoes</a></li>
+            <li class="bag-category">
+                <a href="#bags">Bags</a>
+                <div class="bag-subcategories">
+                    <ul>
+                        <li><a href="#handbags">Handbags</a></li>
+                        <li><a href="#trolley-bags">Trolley Bags</a></li>
+                        <li><a href="#sling-bags">Sling Bags</a></li>
+                        <li><a href="#laptop-bags">Laptop Bags</a></li>
+                        <li><a href="#office-bags">Office Bags</a></li>
+                        <li><a href="#backpacks">Backpacks</a></li>
+                        <li><a href="#bc">Briefcase</a></li>
+                        <li><a href="#travel-bags">Travel Bags</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li><a href="#wallets">Wallets</a></li>
+            <li><a href="#belts">Belts</a></li>
+            <li><a href="#key">Keychains</a></li>
+            <li><a href="#coat">Coat</a></li>
+        </ul>
+    </div>
+</section>
+
+    <section class="products-grid" id="products-container">
+        <!-- Products will be loaded here via JavaScript -->
+    </section>
+
+   
+
+    <footer>
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-section">
+                    <div class="logo">
+                        <img src="images/comp/logo.jpg" alt="SG Leather Shop">
+                    </div>
+                    <p>Premium leather goods crafted with passion and precision since 2010.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/162zZc5HHw/?mibextid=wwXIfr"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/sg.leathers/profilecard/?igsh=MWNtbzVkd3d5dG5uaQ=="><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@mohammedsaitu-bx2wm?si=ihjll0drKCwtMnvz"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                       
+                    </ul>
+                </div>          
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 2nd FLOOR, NO.40, Vepery High Rd,  Periamet, Chennai, Tamil Nadu 600003</li>
+                        <li><i class="fas fa-phone"></i> +91 9840225411 / +91 9840445411</li>
+                        <li><i class="fas fa-envelope"></i> info@sgleather.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sun: 9am - 9pm</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2023 SG Leather Shop. All Rights Reserved.</p>
+                <p>Designed by <a href="https://www.v4sureitsolutions.com/" target="_blank"> V4SURE IT SOLUTIONS</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="whatsapp-menu" id="whatsappMenu">
+        <div class="whatsapp-menu-header">Choose a contact number</div>
+        <a href="https://wa.me/919840225411" target="_blank" rel="noopener">
+            <i class="fab fa-whatsapp"></i> +91 98402 25411
+        </a>
+        <a href="https://wa.me/919840445411" target="_blank" rel="noopener">
+            <i class="fab fa-whatsapp"></i> +91 98404 45411
+        </a>
+    </div>
+
+    <div class="whatsapp-float" id="whatsappFloat">
+        <a href="javascript:void(0)">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script>// Handle bag subcategory selection
+document.querySelectorAll('.bag-subcategories a').forEach(link => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const categoryId = this.getAttribute('href').substring(1);
+        filterProducts(categoryId);
+        
+        // Update active tab
+        document.querySelector('.category-tabs .active').classList.remove('active');
+        document.querySelector('.bag-category > a').classList.add('active');
+    });
+});</script>
+</body>
+</html>
